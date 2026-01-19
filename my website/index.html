@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Areeba Business</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* RESET & BASE */
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Roboto', sans-serif; }
+body { background:#f9f9f9; color:#333; line-height:1.6; }
+a { text-decoration:none; color:inherit; }
+
+/* HEADER */
+header { background:#2c7a7b; color:white; padding:80px 0; position:sticky; top:0; z-index:100; text-align:center; }
+header h1 { font-size:3rem; }
+nav { margin-top:10px; }
+nav a { color:white; margin:0 15px; font-weight:500; padding:5px 10px; border-radius:5px; transition:0.3s; }
+nav a:hover { background:rgba(255,255,255,0.2); }
+
+/* SECTIONS */
+section { max-width:1200px; margin:auto; padding:80px 20px; }
+h2 { text-align:center; font-size:2rem; margin-bottom:40px; color:#2c7a7b; }
+
+/* HOME */
+#home { background:#e0f7f6; text-align:center; }
+#home p { font-size:1.2rem; margin-bottom:20px; }
+#home .btn { background:#2c7a7b; color:white; padding:12px 25px; border-radius:5px; font-weight:500; transition:0.3s; }
+#home .btn:hover { background:#285e61; }
+
+/* SERVICES */
+#services .service-container { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.service { background:white; padding:30px 20px; flex:1 1 300px; border-radius:10px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.3s; }
+.service:hover { transform:translateY(-8px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+.service h3 { margin-bottom:15px; color:#2c7a7b; }
+.service p { font-size:0.95rem; color:#555; }
+
+/* PORTFOLIO */
+#portfolio .portfolio-container { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.portfolio-item { position:relative; overflow:hidden; border-radius:10px; flex:1 1 300px; cursor:pointer; }
+.portfolio-item img { width:100%; display:block; transition:transform 0.3s; border-radius:10px; }
+.portfolio-item:hover img { transform:scale(1.1); }
+.portfolio-item .overlay { position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(44,122,123,0.7); display:flex; justify-content:center; align-items:center; opacity:0; transition:0.3s; color:white; font-size:1.2rem; font-weight:500; text-align:center; padding:10px; border-radius:10px; }
+.portfolio-item:hover .overlay { opacity:1; }
+
+/* ABOUT */
+#about { background:white; text-align:center; }
+#about p { max-width:800px; margin:auto; font-size:1rem; color:#555; }
+
+/* CONTACT */
+#contact { background:#e0f7f6; text-align:center; }
+#contact p { margin-bottom:10px; }
+#contact a { color:#2c7a7b; font-weight:500; transition:0.3s; }
+#contact a:hover { text-decoration:underline; }
+
+/* FOOTER */
+footer { background:#2c7a7b; color:white; text-align:center; padding:20px 0; margin-top:20px; }
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .service-container, .portfolio-container { flex-direction:column; align-items:center; }
+    nav { display:flex; flex-direction:column; gap:10px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>Areeba Business | Graphic Designer & Web Developer</h1>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+<h2>Grow Your Business with Professional Solutions</h2>
+<p>Web Development, Graphic Design & Software Engineering to elevate your business online.</p>
+<a href="#contact" class="btn">Get in Touch</a>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Our Services</h2>
+<div class="service-container">
+    <div class="service">
+        <h3>Web Development</h3>
+        <p>Responsive websites, e-commerce platforms, modern web solutions.</p>
+    </div>
+    <div class="service">
+        <h3>Graphic Design</h3>
+        <p>Logos, branding, social media graphics, and marketing materials.</p>
+    </div>
+    <div class="service">
+        <h3>Software Engineering</h3>
+        <p>Custom software & apps tailored to your business needs efficiently.</p>
+    </div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+<h2>Portfolio</h2>
+<p class="portfolio-desc">
+    Here are some of my recent projects showcasing creativity, functionality, and modern design.
+</p>
+
+<div class="portfolio-container">
+    <div class="portfolio-item">
+        <img src="Untitled-2.jpg" alt="Website Project 1">
+        <div class="overlay">Website Project 1<br>Responsive Business Website</div>
+    </div>
+    <div class="portfolio-item">
+        <img src="Untitled-4.jpg" alt="Logo Design 1">
+        <div class="overlay">Logo Design 1<br>Brand Identity</div>
+    </div>
+    <div class="portfolio-item">
+        <img src="Untitled-7.jpg" alt="Software App 1">
+        <div class="overlay">Software App 1<br>Inventory System</div>
+    </div>
+    <div class="portfolio-item">
+        <img src="Untitled-3.jpg" alt="Website Project 2">
+        <div class="overlay">Website Project 2<br>E-commerce Platform</div>
+    </div>
+    <div class="portfolio-item">
+        <img src="Untitled-5.jpg" alt="Graphic Design 2">
+        <div class="overlay">Graphic Design 2<br>Social Media Campaign</div>
+    </div>
+    <div class="portfolio-item">
+        <img src="Untitled-8.jpg" alt="Mobile App 2">
+        <div class="overlay">Mobile App 2<br>Food Delivery App</div>
+    </div>
+    <div class="portfolio-item">
+        <img src="Untitled-1.jpg" alt="Website Project 3">
+        <div class="overlay">Website Project 3<br>Portfolio Website</div>
+    </div>
+    <div class="portfolio-item">
+        <img src="Untitled-6.jpg" alt="Logo Design 3">
+        <div class="overlay">Logo Design 3<br>Modern Minimal Logo</div>
+    </div>
+     <div class="portfolio-item">
+        <img src="Untitled-9.jpg" alt="Mobile App 2">
+        <div class="overlay">Mobile App 2<br>Food Delivery App</div>
+    </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<p>Hi, I'm Areeba! I specialize in Web Development, Graphic Design, and Software Engineering. I help businesses grow with high-quality digital solutions.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Email: <a href="mailto:areeba@example.com">areebakhaliq0987@.com</a></p>
+<p>WhatsApp: <a href="https://wa.me/1234567890" target="_blank">+92 304 4693141</a></p>
+<p>Let's collaborate and create amazing solutions for your business!</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>&copy; 2026 Areeba Business. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
